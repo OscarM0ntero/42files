@@ -20,7 +20,7 @@ CC = gcc
 
 FLAGS = -Wall -Werror -Wextra
 
-INCLUDE = -framework Cocoa -framework OpenGL -framework IOKit
+INCLUDE = -Iinclude -ldl -lglfw -pthread -lm
 
 MLX = inc/libmlx42.a
 
