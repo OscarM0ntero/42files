@@ -1,0 +1,14 @@
+# macOS / editors
+.DS_Store
+.vscode/
+.vs/
+
+# Build output
+*.o
+*.gch
+a.out
+obj/
+
+# Static libraries are built by each Makefile (so_long keeps its prebuilt ones in inc/)
+*.a
+!cursus_42/2.2_so_long/so_long/inc/*.a
